@@ -1,0 +1,202 @@
+/* Christmas decorations. Loaded by christmas.js, see there for how to switch them off. */
+
+.xmas {
+  --accent: #a8172c;
+  scroll-padding-top: 7rem;
+}
+
+.xmas-snow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Lights under the menu. The fade is slow on purpose: nothing on this site should flash. */
+
+.xmas-lights {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 34px;
+  background: 0 0 / 240px 34px repeat-x;
+  pointer-events: none;
+}
+
+.xmas-lights-wire { background-image: url(lights-wire.svg); }
+.xmas-lights-a { background-image: url(lights-a.svg); }
+.xmas-lights-b { background-image: url(lights-b.svg); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .xmas-lights-a,
+  .xmas-lights-b {
+    animation: xmas-glow 6s ease-in-out infinite alternate;
+  }
+
+  .xmas-lights-b {
+    animation-delay: -6s;
+  }
+}
+
+@keyframes xmas-glow {
+  from { opacity: 1; }
+  to { opacity: 0.45; }
+}
+
+.xmas .intro {
+  padding-top: clamp(3.25rem, 6vw, 4.75rem);
+}
+
+/* Santa hats on the lab name and on every portrait */
+
+.xmas .brand,
+.xmas .people li {
+  position: relative;
+}
+
+.xmas .brand::before,
+.xmas .people li::before {
+  content: "";
+  position: absolute;
+  aspect-ratio: 4 / 3;
+  background: url(hat.svg) center / contain no-repeat;
+  transform: rotate(-24deg);
+  pointer-events: none;
+}
+
+.xmas .brand::before {
+  top: -0.55rem;
+  left: -0.8rem;
+  width: 1.5rem;
+}
+
+.xmas .people li::before {
+  top: -1.35rem;
+  left: -0.9rem;
+  width: 3.75rem;
+}
+
+.xmas .people {
+  row-gap: 3.25rem;
+}
+
+.xmas .sub h3:has(+ .people) {
+  margin-bottom: 2.25rem;
+}
+
+/* Garland on the team photo */
+
+.xmas-photo {
+  position: relative;
+  margin-block: clamp(2rem, 5vw, 3rem) clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.xmas-photo .entry {
+  margin-block: 0;
+}
+
+.xmas-garland {
+  position: absolute;
+  top: -1.1rem;
+  left: -0.9rem;
+  right: -0.9rem;
+  height: 2.5rem;
+  background: url(garland.svg) 0 0 / 10rem 2.5rem round no-repeat;
+  pointer-events: none;
+}
+
+/* Candy cane lines and one ornament per section */
+
+.xmas .section {
+  position: relative;
+  border-top-color: transparent;
+}
+
+.xmas .section::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 0;
+  right: 0;
+  height: 6px;
+  border-radius: 3px;
+  background: repeating-linear-gradient(-45deg, #c8202f 0 9px, #fff 9px 18px);
+  box-shadow: 0 0 0 1px #e9c9cd;
+}
+
+.xmas h2::after {
+  content: "";
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  margin-left: 0.75rem;
+  vertical-align: -0.45rem;
+  background: center / contain no-repeat;
+}
+
+.xmas #research h2::after { background-image: url(tree.svg); }
+.xmas #research + .section h2::after { background-image: url(snowflake.svg); }
+.xmas #team h2::after { background-image: url(gift.svg); }
+.xmas #publications h2::after { background-image: url(star.svg); }
+.xmas #publications + .section h2::after { background-image: url(cane.svg); }
+.xmas #publications + .section + .section h2::after { background-image: url(bauble.svg); }
+.xmas #contact h2::after { background-image: url(bell.svg); }
+
+@media (min-width: 40rem) {
+  .xmas-garland {
+    top: -1.6rem;
+    height: 3.75rem;
+    background-size: 15rem 3.75rem;
+  }
+}
+
+@media (min-width: 60rem) {
+  .xmas h2::after {
+    display: block;
+    width: 5.5rem;
+    height: 5.5rem;
+    margin: 1.5rem 0 0;
+  }
+}
+
+/* Winter scene above the footer */
+
+.xmas-scene {
+  height: clamp(15rem, 26vw, 22rem);
+  margin-top: var(--section);
+  padding: 2rem var(--gutter) 0;
+  background: #071340 url(scene.svg) 47% 100% / auto 100% no-repeat;
+  color: #fff;
+  text-align: center;
+}
+
+.xmas-scene p {
+  font-size: clamp(1.125rem, 2.4vw, 1.625rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+@media (min-width: 60rem) {
+  .xmas-scene {
+    background-position: 50% 100%;
+    background-size: cover;
+  }
+}
+
+.xmas .site-footer {
+  margin-top: 0;
+  border-top: 0;
+}
+
+@media print {
+  .xmas-snow,
+  .xmas-lights,
+  .xmas-garland,
+  .xmas-scene {
+    display: none;
+  }
+}
