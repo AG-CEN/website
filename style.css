@@ -145,7 +145,7 @@ h1 {
   margin-block: clamp(1.5rem, 4vw, 2.5rem);
   border-radius: 0.5rem;
   object-fit: cover;
-  object-position: 50% 25%;
+  aspect-ratio: 9 / 5;
 }
 
 .goals {
@@ -363,7 +363,7 @@ address p + p {
 
 @media (min-width: 60rem) {
   .entry {
-    aspect-ratio: 2 / 1;
+    aspect-ratio: auto;
   }
 
   .section {

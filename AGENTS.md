@@ -16,7 +16,7 @@ This file is the only place for notes and working rules. Do not keep them in too
 
 - `index.html`: all text
 - `style.css`: layout and colours
-- `images/`: pictures. `team/group.jpg` is the photo at the top of the page.
+- `images/`: pictures. `team/group.jpg` (2048 px) and `team/group-1024.jpg` are web copies of the photo at the top of the page. Keep full-size camera originals out of the repo.
 - `.github/workflows/deploy.yml`: deployment
 
 Plain HTML and CSS with no build step, no web fonts and no tracking. To preview, run `python3 -m http.server 8000` and open <http://localhost:8000>.
