@@ -35,10 +35,10 @@ Build and deploy are separate jobs on purpose. In a single job, the deploy step 
 
 ## Content
 
-The text comes from the lab's former university page, [archived in August 2026](https://web.archive.org/web/20260811230529/https://iknd.med.ovgu.de/AG+Dr_+Ciliberti.html). Team names and roles come from a July 2026 copy of the team page, with the roles translated from German. The alumni list was updated by the lab in December 2026.
+The text comes from the lab's former university page, [archived in August 2026](https://web.archive.org/web/20260811230529/https://iknd.med.ovgu.de/AG+Dr_+Ciliberti.html). Team names and roles come from a July 2026 copy of the team page, with the roles translated from German. The alumni list was updated by the lab in December 2026. Photos and figures come from the same pages, downloaded from the university's old server (`www.med.uni-magdeburg.de`). Figure credits are copied from the old page.
 
 ## Open points
 
 - `cenlab.de` is behind Cloudflare and, as of 17 December 2026, redirected to the old university page. The redirect rule has to go, and the domain needs A records for GitHub Pages: 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153, set to "DNS only". Then turn on "Enforce HTTPS" in the Pages settings.
-- Eight of the nine research figures are missing because the archived copies are broken. The originals are needed.
+- Five people have no photo yet and use the placeholder `images/avatar.svg`. To add one, put a square picture in `images/team/` and change that person's `src` in `index.html`. The page crops it to a circle.
 - There is no Impressum or privacy page yet.

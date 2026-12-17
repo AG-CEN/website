@@ -200,6 +200,20 @@ h3 {
   max-width: none;
 }
 
+.topic > figure,
+.topic > .figures {
+  margin-top: 1.75rem;
+}
+
+.with-figure > figure {
+  margin-top: 0;
+}
+
+.figures {
+  display: grid;
+  gap: 1.75rem 2.5rem;
+}
+
 figcaption {
   margin-top: 0.75rem;
   color: var(--muted);
@@ -230,8 +244,22 @@ figcaption {
 .people {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
-  gap: 1.75rem 2rem;
+  gap: 2.5rem 2rem;
   line-height: 1.45;
+}
+
+.group {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.avatar {
+  width: 5.5rem;
+  height: 5.5rem;
+  margin-bottom: 0.875rem;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--line);
 }
 
 .people span {
@@ -311,7 +339,15 @@ address p + p {
 
 @media (min-width: 40rem) {
   .with-figure {
-    grid-template-columns: minmax(0, 1fr) 13.1875rem;
+    grid-template-columns: minmax(0, 1fr) 14rem;
+  }
+
+  .with-figure > .wide {
+    grid-column: 1 / -1;
+  }
+
+  .figures {
+    grid-template-columns: 12.625rem minmax(0, 1fr);
   }
 
   .pubs > li {
