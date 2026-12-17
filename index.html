@@ -3,36 +3,237 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CEN Lab</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-content: center;
-      padding: 2rem;
-      box-sizing: border-box;
-      color: #12171e;
-      font: 1.125rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    }
-    h1 {
-      max-width: 17ch;
-      margin: 0 0 1rem;
-      font-size: clamp(2rem, 6vw, 3.5rem);
-      font-weight: 600;
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-    }
-    p {
-      margin: 0;
-      color: #586271;
-    }
-  </style>
+  <title>CEN Lab: Cognitive Electrophysiology and Neurotechnology, Magdeburg</title>
+  <meta name="description" content="The CEN group studies how the electrophysiological activity of the brain supports human memory, and develops neurotechnologies to understand and treat memory loss.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 16h7l2-6 3 14 4-20 3 16 2-4h7' fill='none' stroke='%230a6a78' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Cognitive Electrophysiology and Neurotechnology Lab</h1>
-    <p>Test page. The new website is on its way.</p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">CEN Lab</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="intro" id="top">
+      <h1>Cognitive Electrophysiology and Neurotechnology</h1>
+      <svg class="trace" viewBox="0 47 1200 70" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0.0 58.2L1.3 58.1L2.7 57.1L4.0 57.6L5.3 57.7L6.7 58.1L8.0 61.1L9.3 59.6L10.7 59.0L12.0 58.5L13.3 61.4L14.7 63.6L16.0 64.0L17.3 63.6L18.7 62.1L20.0 61.5L21.3 60.2L22.7 60.9L24.0 60.0L25.3 59.2L26.7 60.2L28.0 57.4L29.3 57.0L30.7 55.8L32.0 57.7L33.3 59.3L34.7 60.0L36.0 60.2L37.3 59.3L38.7 59.4L40.0 60.5L41.3 62.3L42.7 63.1L44.0 61.2L45.3 63.0L46.7 62.9L48.0 62.7L49.3 65.7L50.7 65.7L52.0 64.1L53.3 68.0L54.7 68.6L56.0 68.9L57.3 70.4L58.7 69.8L60.0 70.3L61.3 73.0L62.7 71.7L64.0 71.2L65.3 70.6L66.7 69.5L68.0 70.5L69.3 71.7L70.7 74.9L72.0 74.5L73.3 76.2L74.7 77.3L76.0 79.4L77.3 80.6L78.7 81.0L80.0 78.5L81.3 81.7L82.7 83.2L84.0 81.9L85.3 79.0L86.7 78.2L88.0 81.3L89.3 84.5L90.7 82.6L92.0 82.8L93.3 83.4L94.7 80.8L96.0 78.5L97.3 78.2L98.7 77.9L100.0 77.3L101.3 75.0L102.7 74.8L104.0 74.8L105.3 74.7L106.7 77.8L108.0 75.8L109.3 74.8L110.7 74.7L112.0 78.4L113.3 79.2L114.7 77.6L116.0 80.4L117.3 80.1L118.7 78.1L120.0 80.2L121.3 77.4L122.7 76.9L124.0 77.6L125.3 77.5L126.7 77.0L128.0 77.4L129.3 76.3L130.7 78.2L132.0 79.2L133.3 77.9L134.7 78.4L136.0 80.2L137.3 78.8L138.7 76.9L140.0 78.4L141.3 80.9L142.7 80.9L144.0 80.8L145.3 81.0L146.7 78.4L148.0 80.1L149.3 77.9L150.7 79.9L152.0 80.7L153.3 79.0L154.7 76.8L156.0 75.6L157.3 75.2L158.7 75.2L160.0 75.0L161.3 74.2L162.7 74.5L164.0 74.0L165.3 73.0L166.7 73.1L168.0 71.9L169.3 71.2L170.7 68.4L172.0 68.7L173.3 70.1L174.7 71.0L176.0 71.0L177.3 69.6L178.7 70.4L180.0 70.0L181.3 67.4L182.7 72.2L184.0 73.6L185.3 72.6L186.7 71.7L188.0 71.3L189.3 72.1L190.7 71.1L192.0 71.0L193.3 72.2L194.7 68.8L196.0 69.5L197.3 71.4L198.7 72.3L200.0 73.2L201.3 73.8L202.7 78.3L204.0 78.4L205.3 76.4L206.7 78.2L208.0 77.9L209.3 76.3L210.7 75.3L212.0 73.6L213.3 77.2L214.7 77.9L216.0 78.4L217.3 77.4L218.7 75.9L220.0 80.5L221.3 78.2L222.7 80.3L224.0 78.7L225.3 80.6L226.7 79.6L228.0 77.2L229.3 77.4L230.7 76.9L232.0 75.6L233.3 75.5L234.7 75.8L236.0 73.4L237.3 72.3L238.7 73.4L240.0 69.6L241.3 72.6L242.7 71.6L244.0 72.6L245.3 72.7L246.7 71.9L248.0 71.9L249.3 71.3L250.7 74.1L252.0 76.1L253.3 74.4L254.7 75.5L256.0 76.4L257.3 77.7L258.7 74.6L260.0 73.1L261.3 70.9L262.7 72.8L264.0 72.9L265.3 74.7L266.7 73.2L268.0 70.8L269.3 72.8L270.7 70.6L272.0 69.8L273.3 70.9L274.7 74.5L276.0 72.0L277.3 72.4L278.7 73.5L280.0 72.7L281.3 72.0L282.7 69.8L284.0 71.9L285.3 70.1L286.7 68.1L288.0 66.6L289.3 67.7L290.7 69.3L292.0 67.7L293.3 67.7L294.7 67.6L296.0 65.3L297.3 66.0L298.7 69.4L300.0 68.9L301.3 70.5L302.7 67.6L304.0 65.9L305.3 65.9L306.7 64.8L308.0 62.6L309.3 61.8L310.7 59.3L312.0 59.3L313.3 57.5L314.7 55.3L316.0 53.4L317.3 55.3L318.7 54.3L320.0 57.6L321.3 58.8L322.7 60.9L324.0 57.9L325.3 59.1L326.7 58.2L328.0 57.7L329.3 57.1L330.7 57.5L332.0 56.6L333.3 53.6L334.7 54.1L336.0 53.7L337.3 52.8L338.7 53.9L340.0 56.5L341.3 57.4L342.7 55.7L344.0 58.6L345.3 59.2L346.7 57.4L348.0 56.4L349.3 56.9L350.7 56.1L352.0 56.5L353.3 58.9L354.7 61.4L356.0 61.8L357.3 59.9L358.7 60.7L360.0 61.8L361.3 62.5L362.7 64.1L364.0 63.2L365.3 64.2L366.7 62.6L368.0 65.4L369.3 63.6L370.7 63.6L372.0 65.6L373.3 63.0L374.7 62.6L376.0 65.3L377.3 65.2L378.7 63.4L380.0 63.2L381.3 61.3L382.7 59.8L384.0 58.9L385.3 58.8L386.7 57.2L388.0 57.1L389.3 57.5L390.7 61.6L392.0 60.3L393.3 58.8L394.7 60.2L396.0 61.6L397.3 59.1L398.7 63.0L400.0 62.7L401.3 59.6L402.7 62.6L404.0 62.5L405.3 60.7L406.7 62.6L408.0 63.1L409.3 63.2L410.7 66.1L412.0 67.2L413.3 67.6L414.7 67.2L416.0 68.3L417.3 69.5L418.7 71.8L420.0 72.6L421.3 71.4L422.7 71.8L424.0 73.6L425.3 75.0L426.7 70.8L428.0 70.0L429.3 70.1L430.7 75.1L432.0 74.0L433.3 73.4L434.7 71.1L436.0 71.2L437.3 72.0L438.7 71.6L440.0 75.0L441.3 73.0L442.7 72.5L444.0 73.6L445.3 71.3L446.7 68.7L448.0 71.6L449.3 72.5L450.7 71.7L452.0 71.2L453.3 71.6L454.7 72.7L456.0 68.8L457.3 67.5L458.7 69.8L460.0 71.8L461.3 68.6L462.7 67.3L464.0 65.0L465.3 64.9L466.7 67.3L468.0 67.4L469.3 71.2L470.7 71.9L472.0 71.5L473.3 70.3L474.7 71.4L476.0 71.3L477.3 70.5L478.7 70.1L480.0 69.4L481.3 69.6L482.7 70.7L484.0 69.8L485.3 70.4L486.7 72.2L488.0 73.3L489.3 73.3L490.7 73.4L492.0 73.2L493.3 73.3L494.7 73.2L496.0 73.6L497.3 75.6L498.7 74.6L500.0 72.9L501.3 72.5L502.7 73.2L504.0 72.7L505.3 74.5L506.7 77.1L508.0 76.2L509.3 76.9L510.7 75.0L512.0 76.2L513.3 79.4L514.7 79.3L516.0 75.4L517.3 75.3L518.7 76.7L520.0 76.8L521.3 75.0L522.7 73.6L524.0 73.1L525.3 70.7L526.7 70.2L528.0 70.8L529.3 70.5L530.7 68.6L532.0 68.4L533.3 68.1L534.7 71.2L536.0 72.2L537.3 71.7L538.7 73.0L540.0 72.0L541.3 72.1L542.7 71.9L544.0 73.5L545.3 70.7L546.7 70.7L548.0 73.0L549.3 74.5L550.7 71.9L552.0 74.6L553.3 74.9L554.7 75.1L556.0 76.8L557.3 80.0L558.7 80.5L560.0 80.7L561.3 79.7L562.7 79.7L564.0 80.8L565.3 80.5L566.7 80.8L568.0 81.5L569.3 82.3L570.7 83.4L572.0 82.8L573.3 84.9L574.7 85.8L576.0 85.6L577.3 87.5L578.7 87.4L580.0 89.5L581.3 89.1L582.7 86.8L584.0 85.0L585.3 84.5L586.7 84.2L588.0 85.7L589.3 81.9L590.7 80.8L592.0 79.1L593.3 80.6L594.7 80.6L596.0 83.0L597.3 80.7L598.7 78.7L600.0 81.4L601.3 80.5L602.7 78.8L604.0 81.0L605.3 82.6L606.7 82.7L608.0 82.0L609.3 82.6L610.7 80.9L612.0 79.2L613.3 77.4L614.7 75.8L616.0 73.5L617.3 72.2L618.7 74.9L620.0 75.7L621.3 77.1L622.7 78.1L624.0 77.4L625.3 76.7L626.7 75.4L628.0 77.5L629.3 78.5L630.7 77.3L632.0 76.7L633.3 76.3L634.7 75.6L636.0 76.0L637.3 74.0L638.7 72.9L640.0 72.7L641.3 73.2L642.7 72.8L644.0 76.1L645.3 75.9L646.7 74.0L648.0 74.8L649.3 72.7L650.7 71.0L652.0 71.9L653.3 70.7L654.7 69.7L656.0 67.7L657.3 65.8L658.7 65.2L660.0 65.8L661.3 65.1L662.7 64.3L664.0 62.4L665.3 61.5L666.7 62.3L668.0 63.7L669.3 63.3L670.7 63.4L672.0 64.1L673.3 63.0L674.7 62.8L676.0 61.7L677.3 60.3L678.7 60.7L680.0 56.9L681.3 58.1L682.7 56.9L684.0 57.6L685.3 56.8L686.7 61.4L688.0 62.6L689.3 62.0L690.7 61.2L692.0 58.1L693.3 59.1"/><path class="burst" d="M693.3 59.1L694.7 58.6L696.0 59.2L697.3 59.5L698.7 60.3L700.0 61.8L701.3 62.0L702.7 64.8L704.0 63.9L705.3 67.1L706.7 68.0L708.0 65.9L709.3 67.5L710.7 67.6L712.0 65.5L713.3 65.7L714.7 67.9L716.0 69.3L717.3 71.1L718.7 72.7L720.0 75.2L721.3 71.5L722.7 66.9L724.0 64.9L725.3 64.1L726.7 67.3L728.0 70.2L729.3 77.6L730.7 80.6L732.0 81.0L733.3 76.9L734.7 68.2L736.0 60.7L737.3 61.2L738.7 69.1L740.0 78.6L741.3 88.5L742.7 91.4L744.0 83.6L745.3 70.5L746.7 59.7L748.0 51.0L749.3 57.3L750.7 71.4L752.0 90.2L753.3 101.4L754.7 102.7L756.0 86.0L757.3 65.6L758.7 54.3L760.0 55.5L761.3 70.3L762.7 88.5L764.0 107.1L765.3 112.9L766.7 103.7L768.0 83.8L769.3 65.3L770.7 55.2L772.0 62.8L773.3 79.9L774.7 99.3L776.0 110.8L777.3 109.4L778.7 96.1L780.0 76.0L781.3 62.2L782.7 57.2L784.0 66.2L785.3 83.0L786.7 97.5L788.0 102.9L789.3 97.4L790.7 84.0L792.0 69.9L793.3 62.2L794.7 63.4L796.0 69.0L797.3 80.6L798.7 86.5L800.0 81.6L801.3 79.0L802.7 71.6L804.0 65.1L805.3 63.2L806.7 65.4L808.0 70.7L809.3 74.0L810.7 75.0L812.0 71.9L813.3 71.3L814.7 68.6L816.0 66.0L817.3 67.2L818.7 69.6L820.0 69.5L821.3 71.1L822.7 69.3L824.0 66.9L825.3 65.2L826.7 63.8L828.0 64.1L829.3 67.0L830.7 67.5L832.0 67.2L833.3 68.4L834.7 68.4L836.0 66.9L837.3 68.3L838.7 67.3L840.0 64.9L841.3 66.9"/><path d="M841.3 66.9L842.7 67.6L844.0 68.5L845.3 66.7L846.7 67.2L848.0 66.8L849.3 68.9L850.7 69.5L852.0 70.1L853.3 73.3L854.7 70.9L856.0 69.9L857.3 73.2L858.7 71.9L860.0 72.3L861.3 71.7L862.7 71.4L864.0 74.1L865.3 74.1L866.7 71.6L868.0 72.9L869.3 74.5L870.7 76.2L872.0 77.3L873.3 75.8L874.7 72.7L876.0 72.3L877.3 72.4L878.7 69.4L880.0 71.4L881.3 73.2L882.7 72.8L884.0 72.6L885.3 74.8L886.7 76.9L888.0 76.3L889.3 76.0L890.7 78.3L892.0 78.4L893.3 79.2L894.7 78.4L896.0 78.8L897.3 79.2L898.7 80.0L900.0 78.7L901.3 77.3L902.7 79.0L904.0 78.7L905.3 80.9L906.7 81.5L908.0 81.0L909.3 79.6L910.7 81.5L912.0 82.6L913.3 83.0L914.7 86.0L916.0 86.0L917.3 87.1L918.7 86.4L920.0 88.1L921.3 90.7L922.7 89.5L924.0 88.4L925.3 88.6L926.7 86.6L928.0 86.8L929.3 87.4L930.7 86.1L932.0 88.1L933.3 88.2L934.7 87.1L936.0 84.9L937.3 84.6L938.7 83.6L940.0 84.1L941.3 83.0L942.7 79.9L944.0 81.0L945.3 77.1L946.7 78.6L948.0 78.6L949.3 78.2L950.7 76.5L952.0 78.6L953.3 81.3L954.7 79.2L956.0 77.2L957.3 75.9L958.7 71.9L960.0 72.4L961.3 72.7L962.7 71.9L964.0 72.0L965.3 70.2L966.7 73.1L968.0 74.0L969.3 79.3L970.7 76.8L972.0 76.8L973.3 74.8L974.7 71.4L976.0 72.2L977.3 73.1L978.7 74.2L980.0 75.5L981.3 76.1L982.7 74.7L984.0 74.5L985.3 74.3L986.7 74.5L988.0 72.9L989.3 72.4L990.7 72.9L992.0 72.0L993.3 72.4L994.7 74.2L996.0 71.6L997.3 71.0L998.7 72.6L1000.0 70.7L1001.3 70.3L1002.7 72.7L1004.0 69.6L1005.3 69.2L1006.7 67.9L1008.0 67.9L1009.3 68.2L1010.7 70.5L1012.0 68.4L1013.3 68.1L1014.7 68.3L1016.0 67.4L1017.3 67.0L1018.7 65.8L1020.0 66.4L1021.3 66.4L1022.7 69.4L1024.0 69.1L1025.3 67.2L1026.7 64.8L1028.0 65.6L1029.3 65.8L1030.7 63.5L1032.0 64.6L1033.3 63.9L1034.7 62.1L1036.0 63.2L1037.3 62.4L1038.7 64.7L1040.0 65.2L1041.3 66.1L1042.7 66.5L1044.0 65.4L1045.3 62.8L1046.7 65.6L1048.0 67.6L1049.3 67.5L1050.7 69.9L1052.0 69.5L1053.3 69.1L1054.7 70.1L1056.0 69.8L1057.3 72.7L1058.7 71.4L1060.0 73.9L1061.3 74.6L1062.7 74.8L1064.0 74.8L1065.3 72.8L1066.7 72.5L1068.0 72.9L1069.3 71.8L1070.7 69.3L1072.0 69.7L1073.3 69.4L1074.7 67.8L1076.0 67.9L1077.3 70.3L1078.7 66.2L1080.0 63.5L1081.3 67.7L1082.7 67.8L1084.0 67.0L1085.3 65.5L1086.7 64.7L1088.0 65.4L1089.3 67.1L1090.7 66.4L1092.0 64.5L1093.3 66.1L1094.7 67.1L1096.0 66.3L1097.3 68.5L1098.7 67.6L1100.0 67.1L1101.3 65.4L1102.7 65.8L1104.0 66.3L1105.3 66.0L1106.7 65.2L1108.0 65.5L1109.3 64.7L1110.7 63.0L1112.0 61.1L1113.3 58.9L1114.7 61.0L1116.0 62.0L1117.3 65.9L1118.7 62.2L1120.0 63.4L1121.3 63.2L1122.7 62.3L1124.0 64.4L1125.3 63.2L1126.7 63.1L1128.0 65.6L1129.3 64.3L1130.7 61.9L1132.0 64.7L1133.3 62.7L1134.7 62.0L1136.0 61.1L1137.3 60.3L1138.7 58.4L1140.0 59.1L1141.3 58.0L1142.7 58.9L1144.0 57.8L1145.3 59.2L1146.7 59.1L1148.0 56.1L1149.3 55.8L1150.7 56.3L1152.0 58.1L1153.3 58.8L1154.7 57.8L1156.0 55.8L1157.3 55.1L1158.7 54.3L1160.0 54.6L1161.3 52.6L1162.7 53.8L1164.0 54.8L1165.3 53.5L1166.7 53.8L1168.0 54.5L1169.3 55.6L1170.7 55.9L1172.0 55.0L1173.3 54.7L1174.7 57.0L1176.0 56.4L1177.3 56.4L1178.7 58.3L1180.0 57.2L1181.3 58.1L1182.7 59.0L1184.0 58.2L1185.3 56.9L1186.7 59.2L1188.0 59.3L1189.3 61.6L1190.7 58.7L1192.0 60.9L1193.3 60.2L1194.7 62.5L1196.0 62.3L1197.3 60.2L1198.7 65.8L1200.0 67.1"/></svg>
+      <ul class="goals">
+        <li>We aim to understand how the formation, maintenance and retrieval of human memory is supported by the electrophysiological activity of the brain.</li>
+        <li>We develop neurotechnologies which can help us understand the cognitive role of human electrophysiological activity patterns and treat neurological disorders such as memory loss.</li>
+      </ul>
+    </div>
+
+    <section class="section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <div class="stack">
+        <div class="topic with-figure">
+          <div>
+            <h3>Recording inside the human brain</h3>
+            <p>Our research leverages on the rare opportunity of measuring brain activity intracranially in patients affected by pharmaco-resistant epilepsy. In pharmaco-resistant epilepsy patients, neurologists use intracranial electroencephalography (iEEG) to delineate the epileptogenic focus, when non-invasive scalp EEG and other techniques have been insufficient to localize it. iEEG is recorded with intracranial electrodes and it has higher spatial resolution and higher signal-to-noise ratio than scalp EEG.</p>
+            <p>iEEG is generally more used in mesial temporal lobe epilepsy. Therefore, the clinical intracranial macroelectrodes often record electrophysiology signals from the hippocampus, the entorhinal cortex and the amygdala, which are very important for cognitive processes such as memory. However, other areas, such as the frontal cortex, are also not uncommon implantation targets.</p>
+          </div>
+          <figure>
+            <img src="images/intracranial-electrode.jpg" width="211" height="259" alt="Drawing of a brain cross-section with a thin depth electrode inserted through the skull into the tissue.">
+            <figcaption>© Grande et al., 2020, cropped. Creative Commons Attribution License. <a href="https://doi.org/10.3389/fnhum.2020.611291">Source</a></figcaption>
+          </figure>
+        </div>
+
+        <div class="topic">
+          <h3>Single neurons</h3>
+          <p>In addition to the very valuable iEEG recordings from the clinical macroelectrodes, our iEEG recordings also include signals recorded with microelectrodes. The additional microelectrodes have a diameter of about 40 μm (smaller than the hair) and spread out of the tip of the clinical intracranial electrode. They are added solely for research purposes and, because of their small size, they can record the electrophysiological firing activity generated by nearby individual neurons.</p>
+          <p>We analyze this data by using algorithms which classify the different waveforms recorded by a single microwire into action potentials generated by different neurons. We also use population decoding methods to extract the information associated by the neurons (e.g. “concept” neurons which preferably fire in response to specific images of the same individual). To localize the site of the macro- and micro-electrodes with high spatial resolution, we combine post-implantation CT scans with pre-implantation neuroimaging scans from the 7-Tesla MRI, available at the University of Magdeburg.</p>
+        </div>
+
+        <div class="topic">
+          <h3>Brain stimulation</h3>
+          <p>With intracranial electrodes, we can not only record the brain’s electrophysiological activity at neuron-level spatial resolution, but we can also modulate this activity via electrical deep-brain stimulation (DBS). Because we combine iEEG recordings and DBS with cognitive tasks (e.g. mnemonic discrimination tasks), we can infer links between brain activity and human memory. Electrical stimulation is delivered through either the macro- or microelectrodes in specific temporal patterns, mimicking physiological activation.</p>
+        </div>
+
+        <div class="topic">
+          <h3>Closed-loop experiments</h3>
+          <p>In order to pinpoint cause and effect between specific electrophysiological patterns and cognition, we deploy closed-loop technologies. During closed-loop experiments, a real-time hardware-software system ensures that DBS is precisely timed to the occurrence of specific short-lasting (~40-1000 ms) electrophysiological patterns, such as fast oscillations (~80-120 Hz), bursts of firing neurons or phases of an underlying rhythm (e.g. theta at ~4-8 Hz).</p>
+          <p>For this purpose, we take advantage of <a href="https://doi.org/10.1088/1741-2552/aa7526">Falcon</a>, a software platform for closed-loop experiments, which can deliver a stimulation to brain with submillisecond round-trip latency and can adapt to a variety of experiments.</p>
+        </div>
+
+        <div class="topic">
+          <h3>Towards a cognitive neuroprosthesis</h3>
+          <p>Last but not least, we are also interested in improving the current microelectrode technology for studying cognition in humans. Our goal is to upscale the number of simultaneously recorded neurons.</p>
+          <p>In the long run, we aim to lay the grounds for the development of a cognitive neuroprosthesis: a brain implant which can restore the ability to store and retrieve information in people suffering from memory disorders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="streams-title">
+      <h2 id="streams-title">Research streams</h2>
+      <ul class="rows">
+        <li>Circuit-specific manipulations of the hippocampo-entorhinal subnetworks via DBS (CRC project).</li>
+        <li>Study of the effect of non-invasive stimulation (electrical and focused ultra-sound) on the activity of individual neurons (CRC project).</li>
+        <li>Closed-loop manipulation of hippocampal transient patterns during sleep-mediated memory consolidation.</li>
+        <li>Adaptive methods for the functional screening of single-neuron activity.</li>
+        <li>Study of pattern separation at the level of single-neuron activity.</li>
+        <li>Closed-loop enhancement of memory encoding/decoding via microstimulation.</li>
+        <li>Upscaling of human single-unit microwire recording technology.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="team" aria-labelledby="team-title">
+      <h2 id="team-title">Team</h2>
+      <div class="stack">
+        <ul class="people">
+          <li><span class="name">Dr. Davide Ciliberti</span> <span class="detail">Principal investigator</span></li>
+          <li><span class="name">Dr. Shih-pi Ku</span> <span class="detail">Postdoctoral researcher</span></li>
+          <li><span class="name">Dr. Şeyma Koç Yilmaz</span> <span class="detail">Postdoctoral researcher</span></li>
+          <li><span class="name">Dr. Peter Vavra</span> <span class="detail">Research associate</span></li>
+          <li><span class="name">Dr. Erika Atucha</span> <span class="detail">Research associate</span></li>
+          <li><span class="name">Aditya Nemali</span> <span class="detail">Research associate</span></li>
+          <li><span class="name">Vighneshvel Thiruppathi</span> <span class="detail">Research associate</span></li>
+          <li><span class="name">Viviana Villafañe Barraza</span> <span class="detail">Doctoral researcher</span></li>
+          <li><span class="name">Katja Hundertmark</span> <span class="detail">Medical laboratory technician</span></li>
+          <li><span class="name">Neha Patil</span> <span class="detail">Research assistant</span></li>
+          <li><span class="name">Enes (Ben) Abdullahoglu</span> <span class="detail">Research assistant</span></li>
+        </ul>
+        <div class="sub">
+          <h3>Alumni</h3>
+          <ul class="people">
+            <li><span class="name">Mariano Nicolás Díaz Rivera</span> <span class="detail">Postdoctoral researcher at the University of California, San Francisco</span></li>
+            <li><span class="name">Farhan Mehmood Khan</span> <span class="detail">Research assistant</span></li>
+            <li><span class="name">Mohammad Masudur Rahman</span> <span class="detail">Research assistant, computer science</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <ol class="rows pubs">
+        <li>
+          <time datetime="2024">2024</time>
+          <div>
+            <a href="https://doi.org/10.1038/s41586-024-07973-1">Human hippocampal and entorhinal neurons encode the temporal structure of experience</a>
+            <p>Tacikowski, P., Kalender, G., <strong>Ciliberti, D.</strong>, &amp; Fried, I. <cite>Nature</cite>, 1–8.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2022">2022</time>
+          <div>
+            <a href="https://doi.org/10.1073/pnas.2123427119">Recurrent Hippocampo-neocortical sleep state divergence in humans</a>
+            <p>Jang, R. S., <strong>Ciliberti, D.</strong>, Mankin, E. A., &amp; Poe, G. R. <cite>Proceedings of the National Academy of Sciences</cite>, 119(44), e2123427119.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2019">2019</time>
+          <div>
+            <a href="https://doi.org/10.1016/j.cub.2019.03.048">Post-learning Hippocampal Replay Selectively Reinforces Spatial Memory for Highly Rewarded Locations</a>
+            <p>Michon, F., Sun, J.-J., Kim, C. Y., <strong>Ciliberti, D.</strong>, &amp; Kloosterman, F. <cite>Current Biology</cite>, 29(9), 1436–1444.e5.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2018">2018</time>
+          <div>
+            <a href="https://doi.org/10.1016/j.celrep.2018.11.033">Real-Time Readout of Large-Scale Unsorted Neural Ensemble Place Codes</a>
+            <p>Hu, S., <strong>Ciliberti, D.</strong>, Grosmark, A. D., Michon, F., Ji, D., Penagos, H., Buzsáki, G., Wilson, M. A., Kloosterman, F., &amp; Chen, Z. <cite>Cell Reports</cite>, 25(10), 2635–2642.e5.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2018">2018</time>
+          <div>
+            <a href="https://doi.org/10.7554/eLife.36275">Real-time classification of experience-related ensemble spiking patterns for closed-loop applications</a>
+            <p><strong>Ciliberti, D.</strong>, Michon, F., &amp; Kloosterman, F. <cite>eLife</cite>, 7, e36275.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2017">2017</time>
+          <div>
+            <a href="https://doi.org/10.1088/1741-2552/aa7526">Falcon: A highly flexible open-source software for closed-loop neuroscience</a>
+            <p><strong>Ciliberti, D.</strong>, &amp; Kloosterman, F. <cite>Journal of Neural Engineering</cite>, 14(4), 045004.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2016">2016</time>
+          <div>
+            <a href="https://doi.org/10.1016/j.knosys.2015.09.013">Kernel density compression for real-time Bayesian encoding/decoding of unsorted hippocampal spikes</a>
+            <p>Sodkomkham, D., <strong>Ciliberti, D.</strong>, Wilson, M. A., Fukui, K., Moriyama, K., Numao, M., &amp; Kloosterman, F. <cite>Knowledge-Based Systems</cite>, 94, 1–12.</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2011">2011</time>
+          <div>
+            <a href="https://doi.org/10.3389/fneng.2011.00013">Dual-Compartment Neurofluidic System for Electrophysiological Measurements in Physically Segregated and Functionally Connected Neuronal Cell Culture</a>
+            <p>Kanagasabapathi, T. T., <strong>Ciliberti, D.</strong>, Martinoia, S., Wadman, W. J., &amp; Decré, M. M. J. <cite>Frontiers in Neuroengineering</cite>, 4.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="partners-title">
+      <h2 id="partners-title">Partners</h2>
+      <div class="stack">
+        <div class="sub">
+          <h3>Clinical partners</h3>
+          <ul class="rows">
+            <li>Dr. med. Friedhelm C. Schmitt <span class="detail">(OvGU, Head of Epileptology, Department of Neurology)</span></li>
+            <li>Prof. Dr. med. Erol Sandalcioglu <span class="detail">(OvGU, Director of Neurosurgery)</span></li>
+          </ul>
+        </div>
+        <div class="sub">
+          <h3>Collaborators</h3>
+          <p class="topic">The CEN lab is part of the <a href="https://sfb1436.de/members/#member-21949-info">CRC1436 collaborative research group</a>. Collaborators include:</p>
+          <ul class="rows" style="margin-top: 1.25rem">
+            <li>Prof. Rodrigo Q. Quiroga <span class="detail">(visiting Professor at OvGU, ICREA Research Professor, Germany/Spain)</span></li>
+            <li>Prof. Dr. med. Dr. rer. nat. Florian Mormann <span class="detail">(University of Bonn, Germany)</span></li>
+            <li>Prof. Dr. Magdalena Sauvage <span class="detail">(Leibniz Institute for Neurobiology, Germany)</span></li>
+            <li>Prof. Dr. Frank Angenstein <span class="detail">(DZNE, Germany)</span></li>
+            <li>Dr. rer. nat. Stefan Dürschmid <span class="detail">(Leibniz Institute for Neurobiology, Germany)</span></li>
+            <li>Dr. Christoph Reichert <span class="detail">(Leibniz Institute for Neurobiology, Germany)</span></li>
+            <li>Prof. Dr. Thomas Wolbers <span class="detail">(DZNE, Germany)</span></li>
+            <li>Prof. Jonathan Kao <span class="detail">(UCLA, USA)</span></li>
+            <li>Prof. Simon Hanslmayr <span class="detail">(University of Glasgow, UK)</span></li>
+            <li>Prof. Dr. med. Felix Rosenow <span class="detail">(Epilepsy Center Frankfurt Rhine-Main, Germany)</span></li>
+            <li>Dr. Fabian Kloosterman <span class="detail">(USA)</span></li>
+            <li>Prof. Dong Song <span class="detail">(USC, USA)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="funding-title">
+      <h2 id="funding-title">Funding</h2>
+      <div class="topic">
+        <p>The group is supported by the EFRE project “Electrophysiology of human memory: invasive brain recording and brain stimulation”. The group is also supported by the SFB1436 DFG grant and by the “MemoryIndex” ERC Advanced Grant.</p>
+        <img class="funding-logo" src="images/funding-eu-sachsen-anhalt.jpg" width="320" height="65" alt="Sachsen-Anhalt. Finanziert von der Europäischen Union (funded by the European Union).">
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <address>
+        <p>Dr. Davide Ciliberti<br>
+          <a href="mailto:davide.ciliberti@med.ovgu.de">davide.ciliberti@med.ovgu.de</a><br>
+          <a href="tel:+493916725054">+49 391 67-25054</a></p>
+        <p>Institute of Cognitive Neurology and Dementia Research (IKND)<br>
+          Otto von Guericke University Magdeburg<br>
+          Leipziger Str. 44, Building 64, Room 506<br>
+          39120 Magdeburg, Germany</p>
+      </address>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Cognitive Electrophysiology and Neurotechnology (CEN) Lab, Magdeburg</p>
+    </div>
+  </footer>
 </body>
 </html>
