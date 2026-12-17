@@ -1,9 +1,9 @@
 :root {
   color-scheme: light;
-  --ink: #12171e;
-  --muted: #586271;
-  --line: #e3e7ec;
-  --accent: #0a6a78;
+  --ink: #071340;
+  --muted: #565f7d;
+  --line: #e2e5ef;
+  --accent: #5232a3;
   --gutter: clamp(1.25rem, 5vw, 3rem);
   --section: clamp(3.5rem, 9vw, 6.5rem);
 }
@@ -129,44 +129,30 @@ nav a:hover {
 /* Intro */
 
 .intro {
-  padding-top: clamp(3.5rem, 10vw, 7rem);
+  display: grid;
+  gap: 2rem clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  padding-top: clamp(2rem, 5vw, 4rem);
+}
+
+.logo {
+  width: min(100%, 24rem);
 }
 
 h1 {
-  max-width: 17ch;
-  font-size: clamp(2.25rem, 6.2vw, 4.25rem);
+  font-size: clamp(2.125rem, 4.6vw, 3.25rem);
   font-weight: 600;
-  line-height: 1.06;
+  line-height: 1.1;
   letter-spacing: -0.03em;
-  text-wrap: balance;
-}
-
-.trace {
-  display: block;
-  width: 100%;
-  height: clamp(4.5rem, 11vw, 8rem);
-  margin-block: clamp(2rem, 5vw, 3.5rem);
-  fill: none;
-  stroke: #b4bdc8;
-  stroke-width: 1.25;
-  stroke-linejoin: round;
-}
-
-.trace path {
-  vector-effect: non-scaling-stroke;
-}
-
-.trace .burst {
-  stroke: var(--accent);
-  stroke-width: 1.5;
 }
 
 .goals {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-  gap: 1.5rem clamp(2rem, 6vw, 5rem);
-  font-size: clamp(1.125rem, 1.8vw, 1.25rem);
-  line-height: 1.55;
+  margin-top: 1.75rem;
+  font-size: 1.125rem;
+}
+
+.goals li + li {
+  margin-top: 1rem;
 }
 
 /* Sections */
@@ -277,7 +263,7 @@ figcaption {
   color: var(--ink);
   font-weight: 600;
   line-height: 1.45;
-  text-decoration-color: #b4bdc8;
+  text-decoration-color: #b3b9d1;
 }
 
 .pubs a:hover {
@@ -334,6 +320,15 @@ address p + p {
 }
 
 @media (min-width: 60rem) {
+  .intro {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+
+  .logo {
+    order: 1;
+    width: 100%;
+  }
+
   .section {
     grid-template-columns: 13rem minmax(0, 1fr);
   }
