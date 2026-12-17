@@ -35,7 +35,7 @@ Build and deploy are separate jobs on purpose. In a single job, the deploy step 
 
 ## Content
 
-The text comes from the lab's former university page, [archived in August 2026](https://web.archive.org/web/20260811230529/https://iknd.med.ovgu.de/AG+Dr_+Ciliberti.html). Team names and roles come from a July 2026 copy of the team page, with the roles translated from German. The alumni list was updated by the lab in December 2026. Photos and figures come from the same pages, downloaded from the university's old server (`www.med.uni-magdeburg.de`). Figure credits are copied from the old page.
+The text comes from the lab's former university page, [archived in August 2026](https://web.archive.org/web/20260811230529/https://iknd.med.ovgu.de/AG+Dr_+Ciliberti.html). Team names, roles, emails and phone numbers come from a July 2026 copy of the team page, with the roles translated from German. The alumni list was updated by the lab in December 2026. Photos and figures come from the same pages, downloaded from the university's old server (`www.med.uni-magdeburg.de`). Figure credits are copied from the old page.
 
 ## Open points
 
