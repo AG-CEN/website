@@ -16,7 +16,7 @@ This file is the only place for notes and working rules. Do not keep them in too
 
 - `index.html`: all text
 - `style.css`: layout and colours
-- `images/`: pictures. `cen-lab-logo.jpg` is the original logo, `cen-lab-logo-web.jpg` the smaller copy used on the page.
+- `images/`: pictures. `team/group.jpg` is the photo at the top of the page.
 - `.github/workflows/deploy.yml`: deployment
 
 Plain HTML and CSS with no build step, no web fonts and no tracking. To preview, run `python3 -m http.server 8000` and open <http://localhost:8000>.
@@ -24,8 +24,8 @@ Plain HTML and CSS with no build step, no web fonts and no tracking. To preview,
 ## Design
 
 - Very simple, elegant and modern.
-- Colours come from the lab logo: navy text, purple links, white background.
-- No university logo. The EU / Sachsen-Anhalt logo in the Funding section is a funding logo.
+- Colours: navy text, purple links, white background.
+- No lab logo and no university logo. The EU / Sachsen-Anhalt logo in the Funding section is a funding logo.
 
 ## Deployment
 
